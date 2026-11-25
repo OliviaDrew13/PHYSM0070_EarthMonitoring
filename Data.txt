@@ -22,8 +22,14 @@ Determining dataset
 	- NASA
 	- see both assignment and initial review paper, to spend a morning collating
 
+Download data:
+- https://linuxconfig.org/download-file-from-url-on-linux-using-command-line
 
 Current list of data I want and why (by latitude and longitude):
+- https://disc.gsfc.nasa.gov/datasets?keywords=GLDAS
+    - 1948-2014, daily
+    - currently not working
+    - https://ldas.gsfc.nasa.gov/data
 - wildfire occurrences (confidences if required)
 	- obvious
 - temperature
@@ -35,6 +41,10 @@ Current list of data I want and why (by latitude and longitude):
 - windspeed
 	- affects how fast fire can spread
 - population density
+    - https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/adhocs/14799ct1217populationdensitytimeseriescensus1981to2011
+    - https://www.ons.gov.uk/explore-local-statistics/indicators/population-density
+    - requires geographical boundaries in a shp file
+    - https://ckan.publishing.service.gov.uk/dataset/counties-and-unitary-authorities-december-2024-boundaries-uk-buc/resource/7d535263-3fcc-4a14-ba37-d34f36381fa5
 	- https://www.ons.gov.uk/datasets/TS006/editions/2021/versions/4
 	- some people = higher ignition risk
 	- very dense = city, lower ignition risk
@@ -44,6 +54,10 @@ Current list of data I want and why (by latitude and longitude):
 	- a decent amount of not correlated with pop density
 	- agricultural land burns like nobodies business, easier ignition
 
+Data collection locations
+- FIRMS, NASA: Wildfire data
+- climate data: https://ldas.gsfc.nasa.gov/data
+    - wont go past 2014: https://disc.gsfc.nasa.gov/datasets/GLDAS_CLSM025_D_2.0/summary?keywords=GLDAS
 
 wildfire occurrences:
 - is this ignition points
