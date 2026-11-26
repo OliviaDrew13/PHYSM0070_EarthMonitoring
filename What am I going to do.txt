@@ -37,8 +37,8 @@ Three types
 - Random Forest
 	- offer classification here
 	- https://www.sciencedirect.com/science/article/pii/S1569843224006733, SpatioTemporal Random Forest and SpatioTemporal Stacking Tree: A novel spatially explicit ensemble learning approach to modeling non-linearity in spatiotemporal non-stationarity
-- SVM
-	- regression here?
+- SVM <- supervised model
+	- classification here?
 	- https://www.sciencedirect.com/science/article/pii/S2666222121000046, Parallel SVM model for forest fire prediction
 - Spatial LSTM
 	- offer regression here
