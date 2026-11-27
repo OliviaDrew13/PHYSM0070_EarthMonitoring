@@ -43,3 +43,12 @@ Three types
 - Spatial LSTM
 	- offer regression here
 	- https://www.sciencedirect.com/science/article/pii/S1574954122001376#s0015
+
+Random Forest:
+- Ensemble machine learning algorithm, builds multiple decision trees
+- Combines their predictions to improve accuracy and reduce overfitting
+- handles large datasets + non-linear relationships well
+- output of the random forest is the class selected by the most trees
+- average over different deep decision trees, trained on different parts of the training set, with the goal of reducing the varaibce
+- small bias increase, some loss of interpretability
+- Bootstrap sampling: https://www.geeksforgeeks.org/maths/bootstrap-method/
